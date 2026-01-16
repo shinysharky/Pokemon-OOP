@@ -1,0 +1,274 @@
+{
+    "trainers": [
+        {
+            "name": "Normal User",
+            "is_user": false,
+            "pokemons": [
+                {
+                    "klasse": "Jirachi",
+                    "name": "Kira Jirachi",
+                    "level": 1,
+                    "ep": 0
+                },
+                {
+                    "klasse": "Traunfugil",
+                    "name": "Kira Traunfugil",
+                    "level": 1,
+                    "ep": 0
+                },
+                {
+                    "klasse": "Cresselia",
+                    "name": "Kira Cresselia",
+                    "level": 1,
+                    "ep": 0
+                },
+                {
+                    "klasse": "Reshiram",
+                    "name": "Kira Reshiram",
+                    "level": 1,
+                    "ep": 0
+                }
+            ]
+        },
+        {
+            "name": "Kai",
+            "is_user": false,
+            "pokemons": [
+                {
+                    "klasse": "Reshiram",
+                    "name": "Kai Reshiram",
+                    "level": 1,
+                    "ep": 0
+                },
+                {
+                    "klasse": "Rayquaza",
+                    "name": "mKai Rayquaza",
+                    "level": 1,
+                    "ep": 0
+                },
+                {
+                    "klasse": "Raikou",
+                    "name": "Kai Raikou",
+                    "level": 1,
+                    "ep": 0
+                }
+            ]
+        },
+        {
+            "name": "Yuna",
+            "is_user": false,
+            "pokemons": [
+                {
+                    "klasse": "Vulnona",
+                    "name": "Yuna Vulnona",
+                    "level": 1,
+                    "ep": 0
+                },
+                {
+                    "klasse": "Glaziola",
+                    "name": "Yuna Glaziola",
+                    "level": 1,
+                    "ep": 0
+                },
+                {
+                    "klasse": "Feelinara",
+                    "name": "Yuna Feelinara",
+                    "level": 1,
+                    "ep": 0
+                }
+            ]
+        },
+        {
+            "name": "Sora",
+            "is_user": false,
+            "pokemons": [
+                {
+                    "klasse": "Seemops",
+                    "name": "Sora Seemops",
+                    "level": 1,
+                    "ep": 0
+                },
+                {
+                    "klasse": "Aquana",
+                    "name": "Sora Aquana",
+                    "level": 1,
+                    "ep": 0
+                },
+                {
+                    "klasse": "Garados",
+                    "name": "Sora Garados",
+                    "level": 1,
+                    "ep": 0
+                }
+            ]
+        },
+        {
+            "name": "Aiko",
+            "is_user": false,
+            "pokemons": [
+                {
+                    "klasse": "Psiana",
+                    "name": "Aiko Psiana",
+                    "level": 1,
+                    "ep": 0
+                },
+                {
+                    "klasse": "Nachtara",
+                    "name": "Aiko Nachtara",
+                    "level": 1,
+                    "ep": 0
+                },
+                {
+                    "klasse": "Folipurba",
+                    "name": "Aiko Folipurba",
+                    "level": 1,
+                    "ep": 0
+                }
+            ]
+        },
+        {
+            "name": "Jack",
+            "is_user": false,
+            "pokemons": [
+                {
+                    "klasse": "Rayquaza",
+                    "name": "Jack Rayquaza",
+                    "level": 1,
+                    "ep": 0
+                },
+                {
+                    "klasse": "Reshiram",
+                    "name": "Jack Reshiram",
+                    "level": 1,
+                    "ep": 0
+                }
+            ]
+        },
+        {
+            "name": "Venus",
+            "is_user": false,
+            "pokemons": [
+                {
+                    "klasse": "Pummeluff",
+                    "name": "Venus Pummeluff",
+                    "level": 1,
+                    "ep": 0
+                },
+                {
+                    "klasse": "Bauz",
+                    "name": "Venus Bauz",
+                    "level": 1,
+                    "ep": 0
+                }
+            ]
+        },
+        {
+            "name": "Riku",
+            "is_user": false,
+            "pokemons": [
+                {
+                    "klasse": "Blitza",
+                    "name": "Riku Blitza",
+                    "level": 1,
+                    "ep": 0
+                },
+                {
+                    "klasse": "Flamara",
+                    "name": "Riku Flamara",
+                    "level": 1,
+                    "ep": 0
+                },
+                {
+                    "klasse": "Pummeluff",
+                    "name": "Riku Pummeluff",
+                    "level": 1,
+                    "ep": 0
+                }
+            ]
+        },
+        {
+            "name": "Noa",
+            "is_user": false,
+            "pokemons": [
+                {
+                    "klasse": "Giratina",
+                    "name": "Noa Giratina",
+                    "level": 1,
+                    "ep": 0
+                }
+            ]
+        },
+        {
+            "name": "Toshi",
+            "is_user": false,
+            "pokemons": [
+                {
+                    "klasse": "Wiesor",
+                    "name": "Toshi Wiesor",
+                    "level": 1,
+                    "ep": 0
+                }
+            ]
+        },
+        {
+            "name": "Ren",
+            "is_user": false,
+            "pokemons": [
+                {
+                    "klasse": "Sniebel",
+                    "name": "Ren Sniebel",
+                    "level": 1,
+                    "ep": 0
+                },
+                {
+                    "klasse": "Goldini",
+                    "name": "Ren Goldini",
+                    "level": 1,
+                    "ep": 0
+                }
+            ]
+        },
+        {
+            "name": "Hina",
+            "is_user": false,
+            "pokemons": [
+                {
+                    "klasse": "Mew",
+                    "name": "Hina Mew",
+                    "level": 1,
+                    "ep": 0
+                }
+            ]
+        },
+        {
+            "name": "Akira",
+            "is_user": false,
+            "pokemons": [
+                {
+                    "klasse": "Mewtu",
+                    "name": "Akira Mewtu",
+                    "level": 1,
+                    "ep": 0
+                },
+                {
+                    "klasse": "Simsala",
+                    "name": "Akira Simsala",
+                    "level": 1,
+                    "ep": 0
+                }
+            ]
+        },
+        {
+            "name": "Debug",
+            "is_user": true,
+            "pokemons": [
+                {
+                    "klasse": "Debugi",
+                    "name": "Ditto",
+                    "level": 100,
+                    "ep": 100
+                }
+            ]
+        }
+    ]
+}
